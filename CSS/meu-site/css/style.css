@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background: #eee;
+    font-family: 'Gill Sans', sans-serif;
+    color: #5a688d;
+}
+
+header {
+    background: #5a688d;
+    text-align: center;
+    padding: 15px;
+    color: #fff;
+    width: 100%;
+}
+
+header h1 {
+    margin: 10px 0 15px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li:not(:last-child) {
+    margin-right: 10px;
+}
+
+a {
+    text-decoration: none;
+    display: block;
+    color: #fff;
+}
+
+section {    
+    padding: 0 15px;    
+}
+
+article, aside, .cards, .card {
+    border-radius: 4px;
+}
+
+article, aside, .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+article, .cards {
+    background: #fff;   
+    margin: 20px 0;
+    padding: 20px;
+}
+
+article h2, .sobre-texto h2 {
+    margin: 5px 0 15px;
+}
+
+article p, .sobre-texto p {
+    margin: 10px 0;
+}
+
+.cards {    
+    display: flex;    
+    gap: 20px;   
+    width: 100%;
+}
+
+.card {
+    background: #eee;
+    text-align: center;
+    padding: 15px;   
+    width: 100%;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+aside {
+    background: rgb(204, 204, 204);
+    padding: 20px;
+    height: 100px;
+}
+
+.sobre {
+    margin: 15px 0;
+    padding: 15px;
+    background: #fff;
+    display: flex;
+}
+
+.sobre-texto {
+    padding: 15px;
+}
+
+
+.sobre-imagem img {
+    height: 450px;
+    min-width: 300px;
+    margin: 25px;
+}
+
+.body-contato {
+    background: url("../assets/contact.jpeg") top center no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.contato {   
+    padding: 40px;
+    width: 100%;    
+    display: flex;
+    justify-content: center;
+}
+
+.contato div {
+    padding: 40px 50px;
+}
+
+.contato form {    
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.contato .form {
+    background: rgba(90, 104, 141, 0.55);
+}
+
+.form h1 {    
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.contato .info {
+    background: rgba(255, 255, 255, 0.85);
+    padding-top: 80px;    
+}
+
+.info h3:not(:first-child) {
+    margin: 25px 0 10px;
+}
+
+.info p {
+    margin: 5px 0;
+    font-style: italic;
+}
+
+.contato form input, .contato textarea {
+    border: 2px solid transparent;
+    margin: 5px 0;
+    padding: 10px;
+    outline: none;
+}
+
+.contato form input:focus, .contato textarea:focus {
+    border: 2px solid #5a688d;    
+}
+
+.contato form input::placeholder, .contato textarea::placeholder {
+    font-family: 'Gill Sans', sans-serif;
+    font-size: 14px;
+}
+
+.form button {
+    background: #5a688d;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 10px 0;
+    padding: 10px;
+    border: none;
+}
+
+.form button:hover {
+    background: #6c799c; 
+}
+
+.image {
+    width: 50%;
+}
+
+.image img {    
+    width: 300px;
+}
+
+footer {
+    background: #5a688d;
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+    width: 100%;
+}
+
+@media screen and (max-width: 650px) {
+    .sobre-imagem img {        
+        display: none;
+    }
+}
