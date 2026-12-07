@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atividade: Site Completo com HTML e CSS</title>
+  <link rel="stylesheet" href="atividadealunos.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1>Meu Site Incrível</h1>
+    <nav class="nav">
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Serviços</a></li>
+        <li><a href="#">Sobre Nós</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <h2 class="title">Bem-vindo</h2>
+      <p>Este é um exemplo de site completo para a atividade. Sua tarefa é adicionar as classes onde fizer sentido para
+        aplicar os estilos do CSS.</p>
+      <img
+        src="https://cmx.weightwatchers.com/assets-proxy/weight-watchers/image/upload/v1594406683/visitor-site/prod/ca/burgers_mobile_my18jv"
+        alt="Imagem de destaque">
+    </section>
+
+    <section class="section">
+      <h2>Nossos Serviços</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Serviço 1</h3>
+          <p>Descrição breve do serviço 1.</p>
+        </div>
+        <div class="card">
+          <h3>Serviço 2</h3>
+          <p>Descrição breve do serviço 2.</p>
+        </div>
+        <div class="card">
+          <h3>Serviço 3</h3>
+          <p>Descrição breve do serviço 3.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>Sobre Nós</h2>
+      <p>Informações sobre a empresa e sua missão. Essa seção pode conter textos mais longos e até imagens ilustrativas.
+      </p>
+    </section>
+
+    <section>
+      <h2>Depoimentos</h2>
+      <div class="depoimentos">
+        <blockquote class="depoimento">
+          <p>"Excelente atendimento e serviços de alta qualidade!"</p>
+          <p>- Cliente Satisfeito</p>
+        </blockquote>
+        <blockquote class="depoimento">
+          <p>"Recomendo fortemente esta empresa para quem busca inovação."</p>
+          <p>- Outro Cliente</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="contact-form">
+      <h2>Contato</h2>
+      <form action="#" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Seu nome">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" placeholder="Seu e-mail">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" placeholder="Escreva sua mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Meu Site Incrível. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const cabecalho = document.querySelector(".header")
+    const titulo = document.querySelector(".title")
+    
+    function createColor() {
+      let r = Math.floor(Math.random() * 256)
+      let g = Math.floor(Math.random() * 256)
+      let b = Math.floor(Math.random() * 256)
+
+      return `${r}, ${g}, ${b}`
+    }
+
+    function changeBackgroundColor(el) {
+      let color = createColor()
+
+      el.style.backgroundColor = `rgb(${color})`
+    }
+
+    function changeColor(el) {
+      let color = createColor()
+
+      el.style.color = `rgb(${color})`
+    }
+
+    setInterval(function () {
+      changeBackgroundColor(cabecalho)
+      // changeColor(titulo)
+    }, 2000)
+
+  </script>
+</body>
+
+</html>
